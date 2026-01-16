@@ -1,0 +1,27 @@
+<ModMetaData>
+	<name>Size Serums</name>
+	<author>Zaire82</author>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+  <packageId>Zaire82.SizeSerums</packageId>
+	<modDependencies>
+		<li>
+			<packageId>Ludeon.RimWorld.Biotech</packageId>
+			<displayName>Biotech</displayName>
+    	</li>
+		<li>
+			<packageId>RedMattis.BigSmall.Core</packageId>
+			<displayName>Big and Small - Genes &amp; More</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2920751126</steamWorkshopUrl>
+		</li>		
+	</modDependencies>
+	<loadAfter>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>Ludeon.RimWorld.Ideology</li>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>brrainz.harmony</li>
+		<li>RedMattis.BigSmall.Core</li>
+	</loadAfter>
+</ModMetaData>

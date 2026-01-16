@@ -1,0 +1,17 @@
+<Defs>
+  <ResearchProjectDef>
+    <defName>TS_PawnGrowthSerums</defName>
+    <label>human size serums</label>
+    <description>Learn how to create serums to change the size of humans.</description>
+    <baseCost>750</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>MedicineProduction</li>
+      <li>BS_AnimalGrowthSerums</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <researchViewX>2</researchViewX>
+    <researchViewY>0.5</researchViewY>
+    <tab>big_and_small</tab>
+  </ResearchProjectDef>
+</Defs>
