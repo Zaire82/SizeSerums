@@ -55,7 +55,7 @@
   </ThingDef>
 
   <ThingDef ParentName="TS_PawnSerumBase">
-    <defName>TitanSerum</defName>
+    <defName>SuperSizer</defName>
     <label>SuperSizer</label>
     <description>A serum to supersize any pawn drastically.</description>
     <graphicData>
@@ -68,12 +68,11 @@
             <severity>1.0</severity>
             </li>
         </outcomeDoers>
-    </ingestible>
-    
+    </ingestible>    
   </ThingDef>
 
   <ThingDef ParentName="TS_PawnSerumBase">
-    <defName>PixieSerum</defName>
+    <defName>SuperShrinker</defName>
     <label>SuperShrinker</label>
     <description>A serum to shrink any pawn drastically.</description>
     <graphicData>
@@ -101,13 +100,22 @@
     <stages>
       <li>
         <statFactors>
-            <IncomingDamageFactor>0.35</IncomingDamageFactor>
-            <MiningSpeed>15.0</MiningSpeed>
-            <DeepDrillingSpeed>15.0</DeepDrillingSpeed>
-            <ConstructionSpeed>15.0</ConstructionSpeed>
-            <MoveSpeed>1.5</MoveSpeed>
+            <MaxNutrition>0.5</MaxNutrition>
+            <MoveSpeed>2.5</MoveSpeed>
+            <EatingSpeed>2.5</EatingSpeed>
+            <MiningSpeed>10.0</MiningSpeed>
+            <DeepDrillingSpeed>10.0</DeepDrillingSpeed>
+            <ConstructionSpeed>10.0</ConstructionSpeed>
+            <ToxicResistance>0.5</ToxicResistance>
+            <MeleeDamageFactor>10</MeleeDamageFactor>
+            <MeleeCooldownFactor>3</MeleeCooldownFactor>
+            <MeleeHitChance>5</MeleeHitChance>
+            <MeleeDodgeChance>0.3</MeleeDodgeChance>
+            <StaggerDurationFactor>0</StaggerDurationFactor>
+            <HuntingStealth>0.25</HuntingStealth>
+            <PawnTrapSpringChance>3</PawnTrapSpringChance>
         </statFactors>
-        <statOffsets> <SM_BodySizeOffset>25</SM_BodySizeOffset> </statOffsets>
+        <statOffsets> <SM_BodySizeOffset>15</SM_BodySizeOffset> </statOffsets>
       </li>
     </stages>
     <comps>
@@ -130,12 +138,18 @@
     <stages>
       <li>
         <statFactors>
-          <SM_BodySizeMultiplier>0.5</SM_BodySizeMultiplier>
-          <MoveSpeed>1.4</MoveSpeed>
-          <IncomingDamageFactor>0.2</IncomingDamageFactor>
-          <MeleeDamageFactor>1.3</MeleeDamageFactor>
+          <SM_BodySizeMultiplier>0.3</SM_BodySizeMultiplier>
+          <MoveSpeed>0.6</MoveSpeed>
+          <EatingSpeed>0.3</EatingSpeed>
+          <MeleeDamageFactor>1.5</MeleeDamageFactor>
+          <MeleeCooldownFactor>0.5</MeleeCooldownFactor>
+          <MeleeDodgeChance>3</MeleeDodgeChance>
+          <IncomingDamageFactor>0.5</IncomingDamageFactor>
+          <PawnTrapSpringChance>0.1</PawnTrapSpringChance>
         </statFactors>        
-        <statOffsets> <SM_BodySizeOffset>-0.4</SM_BodySizeOffset> </statOffsets>
+        <statOffsets>
+          <HuntingStealth>0.35</HuntingStealth>
+        </statOffsets>
       </li>
     </stages>
     <comps>
